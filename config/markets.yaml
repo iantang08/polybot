@@ -1,0 +1,49 @@
+sports:
+  soccer:
+    enabled: true
+    leagues:
+      - EPL        # English Premier League
+      - LaLiga     # Spanish La Liga
+      - UCL        # UEFA Champions League
+      - MLS        # Major League Soccer
+      - Bundesliga
+      - SerieA
+    trigger_events:
+      - score_change
+      - period_start
+      - period_end
+
+  nba:
+    enabled: true
+    trigger_events:
+      - score_change
+      - period_start
+      - period_end
+
+  nfl:
+    enabled: true
+    trigger_events:
+      - score_change
+      - touchdown
+      - period_start
+      - period_end
+
+  nhl:
+    enabled: false
+    trigger_events:
+      - score_change
+      - period_start
+      - period_end
+
+  mlb:
+    enabled: false
+    trigger_events:
+      - score_change
+      - inning_start
+      - inning_end
+
+  tennis:
+    enabled: false
+    trigger_events:
+      - set_score_change
+      - match_end
